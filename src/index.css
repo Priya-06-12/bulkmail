@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.image{
+
+    background-image: url(./images/mail2.jpg);
+    height: 800px;
+    width: 100%;
+    background-repeat: no-repeat;
+    object-fit: cover;
+   
+}
